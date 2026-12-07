@@ -159,6 +159,7 @@ a {
 .splash-logo {
   width: 180px;
   height: auto;
+  filter: brightness(0) invert(1);
   margin-bottom: 2rem;
   animation: pulse 2s infinite;
 }
@@ -228,6 +229,8 @@ a {
 .nav-logo {
   height: 40px;
   width: auto;
+  /* logo artwork is dark grey on transparent: render it white on the dark theme */
+  filter: brightness(0) invert(1);
 }
 
 .hamburger-button {
