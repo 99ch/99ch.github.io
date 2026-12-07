@@ -159,6 +159,7 @@ a {
 .splash-logo {
   width: 180px;
   height: auto;
+  filter: brightness(0) invert(1);
   margin-bottom: 2rem;
   animation: pulse 2s infinite;
 }
@@ -228,6 +229,8 @@ a {
 .nav-logo {
   height: 40px;
   width: auto;
+  /* logo artwork is dark grey on transparent: render it white on the dark theme */
+  filter: brightness(0) invert(1);
 }
 
 .hamburger-button {
@@ -284,6 +287,8 @@ a {
   inset: 0;
   width: 100%;
   height: 100%;
+  /* fallback for Safari < 17, which drops image-set() with type() entirely */
+  background-image: url('/image/background.webp');
   background-image: image-set(
     url('/image/background.webp') type('image/webp'),
     url('/image/background.png') type('image/png')
@@ -912,6 +917,7 @@ main h2.uk-h2::before {
   transform: translate(-50%, -50%);
   width: 300px;
   height: 300px;
+  background-image: url('/image/logo.webp');
   background-image: image-set(
     url('/image/logo.webp') type('image/webp'),
     url('/image/logo.png') type('image/png')
